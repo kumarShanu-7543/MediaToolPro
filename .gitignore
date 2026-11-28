@@ -1,0 +1,25 @@
+
+# Node.js
+node_modules/
+**/node_modules/
+dist/
+build/
+
+# Java / Maven
+target/
+**/target/
+*.class
+
+# Secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# IDE
+.vscode/
+.idea/
+.settings/
+
+# Logs
+*.log
